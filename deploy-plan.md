@@ -15,8 +15,10 @@ This repository is a Vite + React static application. The deploy process uses Cl
    - `npm install`
 2. Build the app
    - `npm run build`
-3. Publish to Cloudflare Pages
-   - `npx wrangler pages publish dist --project-name webappdev101`
+3. Deploy to Cloudflare Pages
+   - `npx wrangler pages deploy dist --project-name webappdev101 --branch=main --commit-dirty=true --commit-message="Deploy from GitHub Actions"`
+
+> Note: If the root Pages URL still returns 404 after deployment, check Cloudflare Pages project settings and confirm that the production branch is set to `main`.
 
 ## Environment variables
 

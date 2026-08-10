@@ -1,0 +1,1 @@
+\ ; echo CONFIG_OK ; npx wrangler d1 migrations apply wab_Smashup-db --remote ; echo MIGRATION_OK

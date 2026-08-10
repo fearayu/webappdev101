@@ -7,7 +7,7 @@
     "build": "vite build",
     "dev": "vite",
     "9hv'mepy'w'": "vite",
-    "deploy:cloudflare": "wrangler pages publish dist --project-name webappdev101"
+    "deploy:cloudflare": "wrangler pages deploy dist --project-name webappdev101 --branch=main --commit-dirty=true --commit-message=\"Deploy from GitHub Actions\""
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
